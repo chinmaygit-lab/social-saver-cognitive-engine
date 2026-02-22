@@ -136,7 +136,11 @@ Backend runs at:
 http://localhost:8000
 Step 3: Start Frontend
 streamlit run frontend.py
+
+
 🎥 Demo Video
+
+https://drive.google.com/file/d/1A1T5oKuhwTOKCZJmSoz98a9_FCraRote/view?usp=sharing
 
 Add your demo video link here.
 
@@ -159,3 +163,4 @@ Automated scheduled resurfacing notifications
 Chinmaya Satyam K
 Hack the Thread – NITK Surathkal
 Individual Submission
+
