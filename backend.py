@@ -65,7 +65,7 @@ def classify_and_score(text: str):
 
     explanation = (
         f"Categorized as {best_category} because keywords detected: "
-        f"{', '.join(matched_keywords[best_category]) if matched_keywords[best_category] else 'none'}"
+        f"{', '.join(matched_keywords.get(best_category, [])) or 'none'}"
     )
 
     return best_category, best_score, explanation
